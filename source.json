@@ -1,0 +1,47 @@
+{
+  "name": "Chetverka",
+  "identifier": "school.Chetverka.source",
+  "subtitle": "Официальный источник обновлений Chetverka для iOS",
+  "description": "Быстрый и минималистичный клиент электронного дневника e-schools.by для iPhone: расписание, ДЗ, оценки, аналитика с официальной ведомостью, виджет и Dynamic Island.",
+  "iconURL": "https://raw.githubusercontent.com/whoiscuzz/Chetverka-release/main/icon.png",
+  "website": "https://github.com/whoiscuzz/Chetverka-release",
+  "tintColor": "#0A84FF",
+  "featuredApps": [
+    "school.Chetverka"
+  ],
+  "apps": [
+    {
+      "name": "Chetverka",
+      "bundleIdentifier": "school.Chetverka",
+      "developerName": "whoiscuzz",
+      "subtitle": "Электронный дневник e-schools.by для iPhone",
+      "localizedDescription": "Удобный iOS-клиент электронного дневника e-schools.by.\n\n• Расписание и домашние задания с оффлайн-кэшем\n• Аналитика по четвертям и официальная ведомость за год\n• Симулятор оценок и цели по предметам\n• Интерактивный виджет «ДЗ на завтра»\n• Dynamic Island «Навигатор дня»\n• Заметки и фото к урокам",
+      "iconURL": "https://raw.githubusercontent.com/whoiscuzz/Chetverka-release/main/icon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "version": "1.0",
+      "versionDate": "2026-11-27T14:37:46Z",
+      "versionDescription": "Первый релиз Chetverka для друзей: дневник, оценки, ДЗ, аналитика с официальной ведомостью, виджет и Dynamic Island.",
+      "downloadURL": "https://github.com/whoiscuzz/Chetverka-release/releases/download/v1.0/Chetverka.ipa",
+      "size": 1688248,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-11-27T14:37:46Z",
+          "localizedDescription": "Первый релиз Chetverka для друзей: дневник, оценки, ДЗ, аналитика с официальной ведомостью, виджет и Dynamic Island.",
+          "downloadURL": "https://github.com/whoiscuzz/Chetverka-release/releases/download/v1.0/Chetverka.ipa",
+          "size": 1688248,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Чтобы прикреплять фото к заметкам по урокам и менять аватар профиля.",
+          "NSPhotoLibraryUsageDescription": "Чтобы выбирать фото из галереи для заметок и аватара."
+        }
+      }
+    }
+  ],
+  "news": []
+}
